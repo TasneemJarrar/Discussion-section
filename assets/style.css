@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h2,h3,span,p{
+  margin: 0;
+  padding: 0;
+}
+.fall-travel .card_fall-travel{
+  background-image: url(../assets/imgs/Melbourne.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 350px;
+  border-radius: 8px;
+  transform: all .3s ease;
+}
+.fall-travel .card_fall-travel:hover{
+  transform: scale(1.05);
+}
+.btn:hover {
+  transform: scale(1.05);
+}
